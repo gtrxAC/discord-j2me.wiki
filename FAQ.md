@@ -1,6 +1,6 @@
 # Questions
 ### MIDP 1.0 support?
-Currently Discord J2ME uses a few classes that are only available on MIDP 2.0. It may be possible to support MIDP 1.0 in the future.
+There is an experimental MIDP 1.0 version in the works, however it has not been confirmed to work on any device yet.
 
 ### Where are the direct messages and settings? (Nokia/Symbian Belle)
 Press and hold for a couple of seconds on one of your servers in the server list.
@@ -14,6 +14,9 @@ Some phones branded to USA carriers don't allow network access to unsigned J2ME 
 
 ### java.io.IOException: -1
 See [JTube FAQ](https://github.com/shinovon/JTube/blob/master/FAQ.md#symbian-s60).
+
+### java.io.IOException: -5120
+DNS error (server not found). You have either entered the API URL incorrectly or the proxy server is currently offline.
 
 ### java.io.IOException: -7334
 May occur on Symbian UIQ phones - we don't know why. Check your network settings or try another network.
