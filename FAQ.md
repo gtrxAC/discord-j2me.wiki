@@ -22,3 +22,6 @@ See [JTube FAQ](https://github.com/shinovon/JTube/blob/master/FAQ.md#symbian-s60
 
 ### java.io.IOException: -7334
 May occur on Symbian UIQ phones - we don't know why. Check your network settings or try another network.
+
+### java.lang.Exception: Invalid Form Body
+Go to the app's settings and change the message load count to a positive number.
