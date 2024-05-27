@@ -25,3 +25,6 @@ May occur on Symbian UIQ phones - we don't know why. Check your network settings
 
 ### java.lang.Exception: Invalid Form Body
 Go to the app's settings and change the message load count to a positive number.
+
+### Gateway error: java.lang.SecurityException: Permission = javax.microedition.io.Connector.socket
+May occur on Symbian S60 phones. Set network access point for Discord in the application manager.
