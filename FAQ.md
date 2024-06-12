@@ -21,7 +21,7 @@ Some phones branded to USA carriers don't allow network access to unsigned J2ME 
 See [JTube FAQ](https://github.com/shinovon/JTube/blob/master/FAQ.md#symbian-s60).
 
 ### java.io.IOException: -7334
-May occur on Symbian UIQ phones - we don't know why. Check your network settings or try another network.
+Symbian UIQ 3.x phones are currently not supported. UIQ 3 phones [don't like request headers](https://stackoverflow.com/questions/1361509/j2me-error-opening-stream-java-io-ioexception-7334), meaning the token cannot be supplied to the server until a workaround has been implemented.
 
 ### java.lang.Exception: Invalid Form Body
 Go to the app's settings and change the message load count to a positive number.
