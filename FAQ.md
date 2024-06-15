@@ -1,6 +1,6 @@
 # Questions
 ### MIDP 1.0 support?
-There is an experimental MIDP 1.0 version in the works, however it has not been confirmed to work on any device yet.
+There is an experimental MIDP 1.0 version in the works. It is not available for download, as it does not work on the vast majority of devices yet.
 
 # Common errors
 ### DNS errors
@@ -19,6 +19,9 @@ Some phones branded to USA carriers don't allow network access to unsigned J2ME 
 
 ### java.io.IOException: -1
 See [JTube FAQ](https://github.com/shinovon/JTube/blob/master/FAQ.md#symbian-s60).
+
+### java.io.IOException: -18
+Same as IOException -1, see above.
 
 ### java.io.IOException: -7334
 Symbian UIQ 3.x phones are currently not supported. UIQ 3 phones [don't like request headers](https://stackoverflow.com/questions/1361509/j2me-error-opening-stream-java-io-ioexception-7334), meaning the token cannot be supplied to the server until a workaround has been implemented.
