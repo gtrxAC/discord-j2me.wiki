@@ -21,7 +21,7 @@ Some phones branded to USA carriers don't allow network access to unsigned J2ME 
 See [JTube FAQ](https://github.com/shinovon/JTube/blob/master/FAQ.md#symbian-s60).
 
 ### java.io.IOException: -18
-Same as IOException -1, see above.
+Driver failure. Reboot your phone or update your firmware.
 
 ### java.io.IOException: -7334
 Symbian UIQ 3.x phones are currently not supported. UIQ 3 phones [don't like request headers](https://stackoverflow.com/questions/1361509/j2me-error-opening-stream-java-io-ioexception-7334), meaning the token cannot be supplied to the server until a workaround has been implemented.
@@ -33,4 +33,4 @@ Go to the app's settings and change the message load count to a positive number.
 May occur on Symbian S60 phones. Set network access point for Discord in the application manager.
 
 ### Gateway error: java.lang.IOException: set option was failed.
-Gateway does not work on some low-end Samsung phones for some reason.
+Socket connections are not supported on some low-end Samsung phones. Turn off 'Use gateway'.
