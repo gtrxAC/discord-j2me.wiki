@@ -18,7 +18,7 @@ If your device's built-in web browser supports TLS 1.2, you can use `https://cdn
 Note that this does not affect image attachment previews shown in the app itself, as those are directly loaded from Discord's own *media proxy*, `http://media.discordapp.net`. The Discord media proxy is separate from the Discord CDN, and supports non-secure HTTP.
 
 ## Use gateway
-Enables or disables the gateway (WebSocket) connection. Enabling the gateway allows live message updates and nickname colors to be shown, and is required for certain features, like inserting mentions/pings into your messages.
+Enables or disables the gateway (WebSocket) connection. Enabling the gateway allows live message updates and nickname colors to be shown, and is required for certain features, like inserting mentions/pings into your messages *(beta builds only)*. 
 
 ## Gateway URL
 Proxy URL used for Discord gateway connection. The default is `socket://146.59.80.3:8081`. Direct connections without a proxy are not possible, because J2ME does not natively support WebSockets. The gateway proxy converts WebSocket traffic to TCP socket traffic.
