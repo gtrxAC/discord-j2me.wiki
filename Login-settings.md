@@ -1,11 +1,14 @@
 This page describes the settings shown in the initial login screen.
 
-If you've already logged in and want to change your login settings, select `Log out` from the app's main menu (this currently applies to beta/test builds only).
+If you've already logged in and want to change your login settings, select `Log out` from the app's main menu. *(beta builds only)*
+
+## Use Wi-Fi *(BlackBerry only)*
+Compatibility measure for J2ME HTTP implementations used by BlackBerry devices. If enabled, BlackBerry-specific URL parameters `;deviceside=true;interface=wifi` are added to the end of every URL accessed by the client.
 
 ## API URL
 Proxy URL used for interfacing with the Discord HTTP API. The official/default proxy URL is `http://146.59.80.3`.
 
-If your device's Java implementation supports TLS 1.2 (e.g. J2ME Loader and other emulators), you can use `https://discord.com` as the API URL, effectively disabling the use of a proxy. Due to J2ME limitations, doing this means certain features are not supported, for example file uploading or message editing/deleting.
+If your device's Java implementation supports TLS 1.2 (e.g. J2ME Loader and other emulators), you can use `https://discord.com` as the API URL, effectively disabling the use of a proxy. Due to J2ME HTTP limitations, doing this means file uploading and message editing/deleting are not available.
 
 ## CDN URL
 Proxy URL used for Discord CDN (content delivery network), used for loading file attachments in the browser. The default is `http://146.59.80.3:8080`.
