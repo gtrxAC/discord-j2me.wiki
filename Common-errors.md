@@ -22,7 +22,9 @@ Some phones branded to USA carriers don't allow network access to unsigned J2ME 
 See [JTube FAQ](https://github.com/shinovon/JTube/blob/master/FAQ.md#symbian-s60).
 
 ## java.io.IOException: -18
-Driver failure. Reboot your phone or update your firmware. If that doesn't help, your phone's hardware may be faulty.
+"A device required by an i/o operation is not ready to start operations. A common reason for returning this code is because a device has not been initialised, or has no power."
+
+This error code often refers to a driver failure. Reboot your phone or update your firmware. If that doesn't help, your phone's hardware may be faulty.
 
 ## java.lang.Exception: Invalid Form Body
 Go to the app's settings and change the message load count to a positive number.
