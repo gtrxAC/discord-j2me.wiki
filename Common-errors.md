@@ -38,5 +38,8 @@ This error should not occur under normal circumstances, but may be caused by som
 ## java.io.IOException: checkToUseHTTPProxy
 May occur on certain Samsung devices. There is no known fix for this. You may try changing your network configuration settings (e.g. using a WAP gateway). If you find a fix for this, let us know.
 
+## 907 Invalid JAR, illegal host string: starts with "/"
+Uninstall and reinstall the app.
+
 ## Gateway error: java.lang.IOException: set option was failed.
 Versions prior to 4.0.0 did not support socket connections on some low-end Samsung phones. Update to the latest version of the app or turn off 'Use gateway' on the login screen.
