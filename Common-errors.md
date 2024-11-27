@@ -32,5 +32,11 @@ Go to the app's settings and change the message load count to a positive number.
 ## Gateway error: java.lang.SecurityException: Permission = javax.microedition.io.Connector.socket
 May occur on Symbian S60 phones. Set network access point for Discord in the application manager.
 
+## HTTP error 302
+This error should not occur under normal circumstances, but may be caused by someone (e.g. your carrier) intercepting the connection. Check that you can access the proxy server's URL (e.g. http://146.59.80.3) via the web browser.
+
+## java.io.IOException: checkToUseHTTPProxy
+May occur on certain Samsung devices. There is no known fix for this. You may try changing your network configuration settings (e.g. using a WAP gateway). If you find a fix for this, let us know.
+
 ## Gateway error: java.lang.IOException: set option was failed.
-Socket connections are not supported on some low-end Samsung phones. Turn off 'Use gateway'.
+Versions prior to 4.0.0 did not support socket connections on some low-end Samsung phones. Update to the latest version of the app or turn off 'Use gateway' on the login screen.
