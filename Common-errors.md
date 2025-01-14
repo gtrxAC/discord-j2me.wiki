@@ -10,10 +10,13 @@ The server was not found. You have either entered the API URL incorrectly or the
 * **HTTP Error 401**
 * **Check your token**
 * **Gateway error. Message: Authentication failed.**
+* **Received authentication challenge is null** (old J2ME Loader)
 
 Your token was written incorrectly. Check that each character is correct, paying close attention to similar characters like `I`/`l` and `O`/`0`. The token should be a series of about 70 characters, including uppercase and lowercase letters, numbers, underscores, dashes, and periods. It should not have any quotation marks or spaces.
 
 If you're sure the token is correct, you can try uninstalling and reinstalling the app (make sure to copy your token somewhere else first), or trying a different account, changing your account password (regenerates your token), or using a different phone.
+
+There have been recent reports of tokens on some accounts changing frequently every few network requests. There is no known solution for this.
 
 ## java.lang.SecurityException: Application not authorized to access the restricted API
 Some phones branded to USA carriers don't allow network access to unsigned J2ME apps.
@@ -22,7 +25,7 @@ Some phones branded to USA carriers don't allow network access to unsigned J2ME 
 See [JTube FAQ](https://github.com/shinovon/JTube/blob/master/FAQ.md#symbian-s60).
 
 ## java.io.IOException: -18
-"A device required by an i/o operation is not ready to start operations. A common reason for returning this code is because a device has not been initialised, or has no power."
+*"A device required by an i/o operation is not ready to start operations. A common reason for returning this code is because a device has not been initialised, or has no power."*
 
 This error code often refers to a driver failure. Reboot your phone or update your firmware. If that doesn't help, your phone's hardware may be faulty.
 
@@ -33,10 +36,10 @@ Go to the app's settings and change the message load count to a positive number.
 May occur on Symbian S60 phones. Set network access point for Discord in the application manager.
 
 ## HTTP error 302
-This error should not occur under normal circumstances, but may be caused by someone (e.g. your carrier) intercepting the connection. Check that you can access the proxy server's URL (e.g. http://146.59.80.3) via the web browser.
+This error should not occur under normal circumstances, but may be caused by someone (e.g. your carrier) intercepting the connection. Check that you can access the proxy server's URL (e.g. http://146.59.80.3) via the device's built-in web browser.
 
 ## java.io.IOException: checkToUseHTTPProxy
-May occur on certain Samsung devices. There is no known fix for this. You may try changing your network configuration settings (e.g. using a WAP gateway). If you find a fix for this, let us know.
+May occur on certain Samsung devices. There is no known fix for this. You may try changing your network configuration settings (e.g. using a [WAP gateway](https://nbpfan.bs0dd.net/index.php?lang=eng&page=wap%2Fmain)). If you find a fix for this, let us know.
 
 ## 907 Invalid JAR, illegal host string: starts with "/"
 Uninstall and reinstall the app.
