@@ -29,6 +29,9 @@ See [JTube FAQ](https://github.com/shinovon/JTube/blob/master/FAQ.md#symbian-s60
 
 This error code often refers to a driver failure. Reboot your phone or update your firmware. If that doesn't help, your phone's hardware may be faulty.
 
+## java.io.IOException: -34
+The proxy server is probably down - report this on [our server](https://discord.gg/2GKuJjQagp) in the #discord-j2me channel. You can also host your own proxy - see the [DNS errors](#dns-errors) section.
+
 ## java.lang.Exception: Invalid Form Body
 Go to the app's settings and change the message load count to a positive number.
 
