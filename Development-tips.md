@@ -20,7 +20,7 @@ If your language requires a new flag icon, do steps 3 and 4. If `res/icons.png` 
 6. Edit `src/com/gtrxac/discord/LanguageSelector.java`.
     * Add the new language's name to the `langNames` array. The language names should be in the same order as the `langIds` in step 5.
     * Add the new language's flag to the `flags` array (like `s.ic.flagXX`, where `flagXX` is the name of the field you created in step 4, or one of the existing fields in `Icons.java`). The flags should be in the same order as the `langIds` and `langNames`.
-7. Add the translation author's name to `AboutForm.java`.
+7. Add the translation author's name to `AboutForm.java` and `AboutScreen.java`.
     * For this, you may want to create a new string ID in `Strings.java` for the language's name (like `TRANSLATOR_XX`), and add the English name for that language to each language's JSONC file (these can later be translated to the respective languages).
 8. Compile using `build.sh` or `build.bat`.
 9. If you're hosting a proxy server, copy the generated language JSON (not JSONC) files from `proxy/static/lang` to your server's `proxy/static/lang` folder.
